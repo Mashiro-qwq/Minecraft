@@ -47,6 +47,3 @@
         - [[Voxel小地图]VoxelMap Updated](https://modrinth.com/mod/voxelmap-updated) version 1.17.1
         - [[目标显示]Wthit](https://modrinth.com/mod/wthit) version 22.1.0
         - [[自动钓鱼]XplusAutofish](https://modrinth.com/mod/x+-autofish) version 2.0.0
-
-    - 集成的资源包
-        - [[Distant Horizons 遥远的地平线汉化包]](https://modrinth.com/resourcepack/distant-horizons-zh) version 2.4.3

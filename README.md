@@ -8,7 +8,7 @@
 
 ### 使用的文件
 
-- 服务端文件 [server_26.4](https://fubuki.lanzoue.com/i064M4bo0rtg) | [服务端文件归档](https://fubuki.lanzoub.com/b00tgp19g)
+- 服务端文件 [server_26.4](https://fubuki.lanzoub.com/iWdrc4jlm8af) | [服务端文件归档](https://fubuki.lanzoub.com/b00tgp19g)
     - 集成的MOD：37个 ( 基于 [Fabric](https://fabricmc.net/) 加载器 version 1.1.2 和 [Iris](https://www.irisshaders.dev/) 光影着色器 version 3.3.0)
         - [[琥珀API库]Amber](https://modrinth.com/mod/amber) version 11.9.1
         - ~~[[饥饿显示]Appleskin](https://modrinth.com/mod/appleskin) version 3.0.10~~
